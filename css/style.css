@@ -6680,3 +6680,51 @@ mark.wwd-hl { background: linear-gradient(transparent 55%, rgba(240,122,42,0.35)
   .pl-brand h1 { font-size: 1.7rem; }
   .pl-points { margin-bottom: 18px; }
 }
+
+/* ===== Homepage: What Drives Us — Core Values, Guiding Principles (7 Ps), Culture Charter shown in full ===== */
+.wdu-block { margin-top: 56px; }
+.wdu-block:first-of-type { margin-top: 36px; }
+.wdu-head { display: flex; align-items: center; gap: 16px; max-width: 980px; margin: 0 auto 26px; padding-bottom: 14px; border-bottom: 1px solid rgba(0,40,48,.1); }
+.wdu-num { flex: none; width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; font-weight: 800; color: #fff; background: linear-gradient(135deg, #F07A2A, #C63204); font-size: 1.05rem; box-shadow: 0 8px 20px rgba(198,50,4,.25); }
+.wdu-head h3 { margin: 0; color: var(--secondary); font-size: clamp(1.3rem, 2.6vw, 1.7rem); }
+.wdu-head p { margin: 4px 0 0; color: var(--text-light); font-size: .95rem; }
+#guiding-principles .p7-grid { margin-top: 36px; }
+
+/* 7 Ps temple */
+.p7t { --p7t-orange: #F26A1B; --p7t-orange-d: #C63204; --p7t-teal: #11505a; --p7t-cap: #f9d9c4;
+  position: relative; max-width: 1080px; margin: 0 auto; padding: 34px 26px 26px; border-radius: 24px;
+  background: radial-gradient(circle at 50% 0%, rgba(242,106,27,.18), transparent 55%), #062a30; overflow: hidden; }
+.p7t-roof { position: relative; margin: 0 auto; width: 100%; height: 150px; clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  background: linear-gradient(180deg, #ff7a2a 0%, var(--p7t-orange) 45%, var(--p7t-orange-d) 100%);
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding-bottom: 16px; text-align: center; }
+.p7t-logo { width: 34px; height: 34px; background: #fff; border-radius: 50%; padding: 4px; margin-bottom: 6px; }
+.p7t-title { font-family: Georgia, 'Times New Roman', serif; color: #fff; font-size: clamp(1.1rem, 2.8vw, 1.9rem); letter-spacing: .14em; text-transform: uppercase; line-height: 1.1; }
+.p7t-sub { color: rgba(255,255,255,.9); font-size: .68rem; letter-spacing: .22em; text-transform: uppercase; font-weight: 700; margin-top: 4px; }
+.p7t-beam { height: 14px; margin: 0 -8px; border-radius: 4px; background: linear-gradient(180deg, #ff8a3d, var(--p7t-orange-d)); box-shadow: 0 6px 14px rgba(0,0,0,.25); }
+.p7t-cols { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; padding: 0 6px; }
+.p7t-col { display: flex; flex-direction: column; }
+.p7t-cap { height: 12px; margin: 0 -3px; border-radius: 3px; background: var(--p7t-cap); }
+.p7t-shaft { flex: 1; padding: 20px 10px 22px; text-align: center; color: #fff;
+  background: repeating-linear-gradient(90deg, rgba(255,255,255,.05) 0 7px, rgba(0,0,0,.08) 7px 14px), linear-gradient(180deg, #17606b, var(--p7t-teal)); }
+.p7t-icon { display: grid; place-items: center; width: 54px; height: 54px; margin: 0 auto 12px; border-radius: 50%; background: #fff; font-size: 1.55rem; box-shadow: 0 0 0 4px #8a4a2a; }
+.p7t-p { display: block; color: #ff8a3d; font-weight: 800; font-size: 1.35rem; letter-spacing: .04em; }
+.p7t-shaft h4 { color: #fff; font-family: inherit; font-size: .95rem; margin: 6px 0 8px; }
+.p7t-shaft p { margin: 0; color: rgba(255,255,255,.82); font-size: .8rem; line-height: 1.5; }
+.p7t-step { height: 12px; border-radius: 3px; }
+.p7t-step-1 { margin: 0 -2px; background: linear-gradient(180deg, #ff8a3d, var(--p7t-orange-d)); }
+.p7t-step-2 { margin: 0 -10px; background: #17606b; }
+.p7t-step-3 { margin: 0 -18px; background: linear-gradient(180deg, #ff8a3d, var(--p7t-orange-d)); }
+@media (max-width: 900px) {
+  .p7t { padding: 24px 14px 18px; }
+  .p7t-roof { height: 110px; padding-bottom: 12px; }
+  .p7t-cols { grid-template-columns: 1fr; gap: 8px; padding: 10px 4px 10px; }
+  .p7t-col { flex-direction: row; }
+  .p7t-cap { display: none; }
+  .p7t-shaft { display: grid; grid-template-columns: 48px 1fr; grid-template-rows: auto auto; column-gap: 14px; text-align: left; padding: 14px 16px; border-radius: 10px; border-left: 4px solid #ff8a3d; }
+  .p7t-icon { grid-row: 1 / span 2; width: 46px; height: 46px; margin: 0; font-size: 1.3rem; box-shadow: 0 0 0 3px #8a4a2a; }
+  .p7t-p { display: inline; font-size: 1rem; }
+  .p7t-shaft h4 { margin: 2px 0 0; grid-column: 2; }
+  .p7t-icon { grid-row: 1 / span 3; }
+  .p7t-shaft p { grid-column: 2; margin-top: 4px; }
+  .p7t-step-2, .p7t-step-3 { margin: 0; }
+}
