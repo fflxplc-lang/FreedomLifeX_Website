@@ -6887,3 +6887,10 @@ mark.wwd-hl { background: linear-gradient(transparent 55%, rgba(240,122,42,0.35)
 /* 7 Ps temple: ordinal labels "1st P", "2nd P"… — suffix always lowercase */
 .p7t-p { text-transform: none; }
 .p7t-ord { text-transform: lowercase; font-size: .62em; position: relative; top: -.55em; margin-left: .04em; letter-spacing: 0; }
+
+/* ===== "Why Take the FQ Test?" button beside Take Your FQ Test ===== */
+.btn.btn-fq-benefit{background:#fff;color:#C63204;border:2px solid #C63204;margin-left:10px}
+.btn.btn-fq-benefit:hover{background:#C63204;color:#fff}
+.nav-cta .btn.btn-fq-benefit{margin-left:0}
+.banner-hero-btns{display:flex;flex-wrap:wrap;gap:10px}
+.banner-hero-btns .btn.btn-fq-benefit{margin-left:0}

@@ -3,16 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Know Your FQ Score | Freedom LifeX Group</title>
+  <title>Take Your FQ Test | Freedom LifeX Group</title>
   <meta name="description" content="Take the Freedom LifeX Financial Quotient (FQ) test — a 2-minute self-assessment of your money habits across earning, saving, investing, protection and planning." />
   <meta name="keywords" content="Freedom LifeX, FQ Score, Financial Quotient, AMFI Registered Mutual Fund and SIF Distributor, ARN-270604, Financial Freedom" />
     <link rel="icon" href="../images/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="../images/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&family=Poppins:wght@600;700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Poppins:wght@600;700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/fq-boss.css" />
   <style>
     .fq-wrap{max-width:820px;margin:0 auto}
     .fq-card{background:#fff;border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow-md);padding:40px}
@@ -107,7 +108,8 @@
           </div>
         </div>
         <div class="nav-cta">
-          <a href="fq-test.html" class="btn btn-primary btn-sm">Know Your FQ Score</a>
+          <a href="fq-test.html" class="btn btn-primary btn-sm">Take Your FQ Test</a>
+          <a href="fq-test.html#why-fq-test" class="btn btn-fq-benefit btn-sm">Why Take the FQ Test?</a>
           <div class="login-group">
             <button type="button" class="btn btn-outline-dark btn-sm login-toggle" aria-haspopup="true" aria-expanded="false">Login <i class="fa-solid fa-chevron-down"></i></button>
             <div class="login-menu">
@@ -123,80 +125,18 @@
 
   <section class="page-hero">
     <div class="container">
-      <div class="breadcrumb"><a href="../index.html">Home</a> / <span>Know Your FQ Score</span></div>
-      <h1>Know Your FQ Score</h1>
-      <p class="subtitle">Your Financial Quotient — a 2-minute check-up of your money habits</p>
+      <div class="breadcrumb"><a href="../index.html">Home</a> / <span>Take Your FQ Test</span></div>
+      <h1>Take Your FQ Test</h1>
+      <p class="subtitle">Your Financial Quotient — a 5-minute check-up of your money habits</p>
     </div>
   </section>
 
-  <section class="section bg-light">
-    <div class="container">
-      <div class="fq-wrap">
-        <div class="fq-card" data-testid="fq-card">
-
-          <div class="fq-step is-active" id="fqIntro" data-testid="fq-intro">
-            <span class="fq-kicker">Financial Quotient Test</span>
-            <h2>How financially wise are you today?</h2>
-            <p class="lead">Answer 10 quick questions across the five pillars of financial freedom. You will get your FQ score out of 100, a pillar-wise breakdown and next steps from the Freedom LifeX team.</p>
-            <div class="fq-pillars">
-              <div class="fq-pillar"><i class="fa-solid fa-wallet"></i>Earning</div>
-              <div class="fq-pillar"><i class="fa-solid fa-piggy-bank"></i>Saving</div>
-              <div class="fq-pillar"><i class="fa-solid fa-chart-line"></i>Investing</div>
-              <div class="fq-pillar"><i class="fa-solid fa-shield-halved"></i>Protection</div>
-              <div class="fq-pillar"><i class="fa-solid fa-route"></i>Planning</div>
-            </div>
-            <form id="fqLeadForm" class="contact-form" novalidate>
-              <div class="form-row">
-                <div class="form-group"><label for="fqName">Full Name *</label><input type="text" id="fqName" name="name" required data-testid="fq-name-input" /></div>
-                <div class="form-group"><label for="fqPhone">Mobile *</label><input type="tel" id="fqPhone" name="phone" required data-testid="fq-phone-input" /></div>
-              </div>
-              <div class="form-row">
-                <div class="form-group"><label for="fqEmail">Email</label><input type="email" id="fqEmail" name="email" data-testid="fq-email-input" /></div>
-                <div class="form-group"><label for="fqCity">City</label><input type="text" id="fqCity" name="city" data-testid="fq-city-input" /></div>
-              </div>
-              <button type="submit" class="btn btn-primary" data-testid="fq-start-btn">Start the FQ Test <i class="fa-solid fa-arrow-right"></i></button>
-            </form>
-          </div>
-
-          <div class="fq-step" id="fqQuiz" data-testid="fq-quiz">
-            <div class="fq-meta"><span id="fqPillarLabel" data-testid="fq-pillar-label">Earning</span><span id="fqCounter" data-testid="fq-counter">Question 1 of 10</span></div>
-            <div class="fq-progress"><span id="fqProgress"></span></div>
-            <h3 class="fq-q" id="fqQuestion" data-testid="fq-question"></h3>
-            <div class="fq-options" id="fqOptions"></div>
-            <div class="fq-nav">
-              <button type="button" class="btn btn-outline-dark btn-sm" id="fqBack" data-testid="fq-back-btn"><i class="fa-solid fa-arrow-left"></i> Back</button>
-              <button type="button" class="btn btn-primary btn-sm" id="fqNext" data-testid="fq-next-btn" disabled>Next <i class="fa-solid fa-arrow-right"></i></button>
-            </div>
-          </div>
-
-          <div class="fq-step" id="fqResult" data-testid="fq-result">
-            <div id="fqSaveMsg"></div>
-            <div class="fq-result-head">
-              <div class="fq-ring">
-                <svg width="170" height="170" viewBox="0 0 170 170">
-                  <circle cx="85" cy="85" r="74" fill="none" stroke="#E6F2F2" stroke-width="14" />
-                  <circle id="fqRingArc" cx="85" cy="85" r="74" fill="none" stroke="#C63204" stroke-width="14" stroke-linecap="round" stroke-dasharray="465" stroke-dashoffset="465" style="transition:stroke-dashoffset 1.2s ease" />
-                </svg>
-                <div class="fq-ring-val"><div><strong id="fqScore" data-testid="fq-score">0</strong><small>out of 100</small></div></div>
-              </div>
-              <div style="flex:1;min-width:240px">
-                <span class="fq-band" id="fqBand" data-testid="fq-band"></span>
-                <h2 id="fqHeadline"></h2>
-                <p id="fqSummary" class="text-muted" style="color:var(--text-light)"></p>
-              </div>
-            </div>
-            <div class="fq-bars" id="fqBars" data-testid="fq-pillar-bars"></div>
-            <div class="fq-tips"><h4>Your next steps</h4><ul id="fqTips" data-testid="fq-tips"></ul></div>
-            <div class="fq-actions">
-              <a href="contact.html" class="btn btn-primary" data-testid="fq-consult-btn">Talk to a Freedom LifeX Expert</a>
-              <a href="https://wa.me/917977879976" class="btn btn-outline-dark" target="_blank" rel="noopener" data-testid="fq-whatsapp-btn"><i class="fa-brands fa-whatsapp"></i> Send Report on WhatsApp</a>
-              <button type="button" class="btn btn-outline-dark" id="fqRetake" data-testid="fq-retake-btn">Retake Test</button>
-            </div>
-            <p class="calc-disclaimer" style="margin-top:22px;font-size:.82rem;color:var(--text-light)">The FQ score is an indicative self-assessment for educational purposes and is not investment advice. Mutual fund investments are subject to market risks, read all scheme related documents carefully.</p>
-          </div>
-
-        </div>
-      </div>
+  <section class="fq-section">
+    <!-- data-youtube: the "Why take the FQ test?" video on the landing (any YouTube link form). Empty, or a video YouTube does not show publicly (Private), = a "Video coming soon" space; Unlisted/Public plays. -->
+    <div class="fqx" id="fqApp" data-testid="fq-app" data-youtube="https://youtu.be/IGpX8T8zpOs">
+      <div class="fxx-orbs"><div class="fxx-orb a"></div><div class="fxx-orb b"></div><div class="fxx-orb c"></div></div>
+      <main class="fx-main" id="fqMain"></main>
+      <div class="fx-reg fq-disclaimer">The FQ score is an indicative self-assessment for educational purposes and is not investment advice. Mutual fund investments are subject to market risks, read all scheme related documents carefully.</div>
     </div>
   </section>
 
@@ -285,6 +225,12 @@
     <i class="fa-brands fa-whatsapp"></i>
   </a>
   <script src="../js/main.prod.js"></script>
+  <!-- Where the FQ result goes: the Freedom LifeX BOSS LMS (fflxplc-lang/FreedomLifex_BOSS),
+       POST /api/public/website-lead — "details" when the client gives their details,
+       "call" when they ask to be called. A referral code that is a partner's code
+       maps the lead to that partner, so it shows in their LMS too. -->
+  <script>window.FINOWISE_LMS_URL = "https://one.freedomlifex.in";</script>
+  <script src="../js/fq-bank.js"></script>
   <script src="../js/fq-test.js"></script>
 <script>document.addEventListener("click",function(e){var t=e.target.closest(".login-toggle");document.querySelectorAll(".login-group.open").forEach(function(g){if(!t||g!==t.parentNode){g.classList.remove("open");g.querySelector(".login-toggle").setAttribute("aria-expanded","false");}});if(t){var g=t.parentNode;var o=g.classList.toggle("open");t.setAttribute("aria-expanded",o);}});</script>
 </body>
