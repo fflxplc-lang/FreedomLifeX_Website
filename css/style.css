@@ -6894,3 +6894,17 @@ mark.wwd-hl { background: linear-gradient(transparent 55%, rgba(240,122,42,0.35)
 .nav-cta .btn.btn-fq-benefit{margin-left:0}
 .banner-hero-btns{display:flex;flex-wrap:wrap;gap:10px}
 .banner-hero-btns .btn.btn-fq-benefit{margin-left:0}
+
+/* ===== Desktop nav fit (05-12-2026) =====
+   From 1101px (where the hamburger menu ends) to 1499px the full menu plus
+   three buttons is wider than the screen, cutting off the right-hand buttons.
+   There the "Why Take the FQ Test?" button leaves the top bar (it stays in the
+   page's hero and CTA, and in the mobile menu) and the spacing tightens. */
+@media (min-width: 1101px) and (max-width: 1499px) {
+  .navbar .nav-cta .btn.btn-fq-benefit { display: none; }
+}
+@media (min-width: 1101px) and (max-width: 1280px) {
+  .navbar .nav-menu { gap: 2px; }
+  .navbar .nav-menu > li > a { padding-left: 9px; padding-right: 9px; }
+  .navbar .nav-cta { gap: 8px; }
+}
