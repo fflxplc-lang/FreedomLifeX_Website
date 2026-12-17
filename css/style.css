@@ -6908,3 +6908,23 @@ mark.wwd-hl { background: linear-gradient(transparent 55%, rgba(240,122,42,0.35)
   .navbar .nav-menu > li > a { padding-left: 9px; padding-right: 9px; }
   .navbar .nav-cta { gap: 8px; }
 }
+
+/* ===== Become a Partner — Thank You popup (17-12-2026) ===== */
+body.ps-modal-open { overflow: hidden; }
+.ps-modal { position: fixed; inset: 0; z-index: 10000; display: grid; place-items: center; padding: 20px; background: rgba(0, 30, 38, .62); backdrop-filter: blur(3px); animation: psFade .2s ease; }
+.ps-modal-card { position: relative; width: 100%; max-width: 520px; max-height: calc(100vh - 40px); overflow: auto; background: #fff; border-radius: 22px; padding: 36px 32px 28px; text-align: center; box-shadow: 0 30px 80px rgba(0,0,0,.28); animation: psRise .25s ease; }
+.ps-modal-x { position: absolute; top: 12px; right: 14px; width: 36px; height: 36px; border: 0; border-radius: 50%; background: #F1F4F6; color: #33424a; font-size: 22px; line-height: 1; cursor: pointer; }
+.ps-modal-x:hover { background: #E3E8EC; }
+.ps-thanks-ico { width: 72px; height: 72px; margin: 0 auto 14px; border-radius: 50%; display: grid; place-items: center; font-size: 34px; font-weight: 700; color: #fff; background: linear-gradient(135deg, #C63204, #F25C2A); box-shadow: 0 10px 26px rgba(198,50,4,.35); }
+.ps-modal-card h3 { margin: 0 0 8px; font-family: 'Playfair Display', serif; font-size: 1.7rem; color: #0F3A49; }
+.ps-thanks-sub { color: #4a5a62; line-height: 1.6; margin: 0 0 6px; }
+.ps-steps { list-style: none; counter-reset: ps; text-align: left; margin: 18px 0 6px; padding: 0; display: grid; gap: 12px; }
+.ps-steps li { counter-increment: ps; position: relative; padding: 12px 14px 12px 54px; border-radius: 14px; background: #F6F8F9; }
+.ps-steps li::before { content: counter(ps); position: absolute; left: 14px; top: 12px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: #0F3A49; color: #fff; font-weight: 700; font-size: .9rem; }
+.ps-steps li > b { display: block; color: #0F3A49; }
+.ps-steps span b { color: #0F3A49; }
+.ps-steps span { display: block; color: #4a5a62; font-size: .92rem; line-height: 1.5; margin-top: 2px; }
+.ps-modal-acts { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 20px; }
+@keyframes psFade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes psRise { from { opacity: 0; transform: translateY(14px) scale(.98); } to { opacity: 1; transform: none; } }
+@media (max-width: 520px) { .ps-modal-card { padding: 30px 20px 22px; } .ps-modal-acts .btn { width: 100%; justify-content: center; } }
