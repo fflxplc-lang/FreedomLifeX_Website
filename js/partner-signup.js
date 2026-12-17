@@ -9,9 +9,9 @@
    The BOSS address can be overridden per site with window.FLX_BOSS_URL, and
    the site's name (stored on the prospect) with window.FLX_SITE_NAME. */
 (function () {
-  var BOSS_URL = String(window.FLX_BOSS_URL || 'https://one.freedomlifex.in').replace(/\/+$/, '');
+  var BOSS_URL = String(window.FLX_BOSS_URL || 'https://boss.freedomlifex.in').replace(/\/+$/, '');
   var SITE = window.FLX_SITE_NAME || 'FreedomLifeX';
-  var PARTNER_LOGIN = window.FLX_PARTNER_LOGIN || 'https://partner.freedomlifex.in/login';
+  var PARTNER_LOGIN = window.FLX_PARTNER_LOGIN || 'https://saass.freedomlifex.in/login';
   var WA_NUMBER = '917977879976';
   var form = document.getElementById('partnerSignupForm');
   if (!form) return;
